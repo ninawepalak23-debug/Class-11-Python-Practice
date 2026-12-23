@@ -39,3 +39,9 @@ print(numbers)
 #removing number that is in the end of the list
 numbers.pop()
 print(numbers)
+#WAP to ask height in cm and convert it to feets and inches
+L_cm=int(input("Enter your height in cm: "))
+L_ft=L_cm/30.48
+L_f=L_cm//30.48
+L_in=(L_ft-L_f)*12
+print(L_f,"feet and",L_in,"inches")

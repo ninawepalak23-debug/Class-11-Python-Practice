@@ -5,8 +5,6 @@ print(a)
 print(b)
 i=0
 while i>=0 and i<n-2:
-    c=a+b
-    a=b
-    b=c
+    a, b=b, a+b
     print(c)
     i=i+1
